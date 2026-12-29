@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zahin Nazran | Analyst Portfolio</title>
+<style>
+:root{--bg:#f7f6f2;--card:#fff;--ink:#1c2321;--mute:#5d6965;--line:#dedbd2;--accent:#0f6b5c}
+@media (prefers-color-scheme:dark){:root{--bg:#121716;--card:#1a2120;--ink:#e8ecea;--mute:#9aa8a3;--line:#2c3634;--accent:#5cc7b2}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main,header,footer{max-width:820px;margin:0 auto;padding:0 20px}
+header{padding-top:56px}
+nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:48px;font-size:14px}
+a{color:var(--accent)}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.15;letter-spacing:-.02em;margin-bottom:14px}
+h2{font-size:14px;text-transform:uppercase;letter-spacing:.1em;color:var(--mute);margin:56px 0 18px}
+h3{font-size:20px;line-height:1.3}
+.lead{color:var(--mute);font-size:18px;max-width:60ch}
+article{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;margin-bottom:18px}
+.status{display:inline-block;font-size:12px;border:1px solid var(--accent);color:var(--accent);border-radius:99px;padding:1px 10px;margin:8px 0 12px}
+dt{font-weight:600;font-size:13px;margin-top:12px}
+dd{color:var(--mute)}
+.flow{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px;list-style:none;counter-reset:s}
+.flow li{font-size:12px;border:1px solid var(--line);border-radius:6px;padding:3px 9px}
+.flow li+li::before{content:"\2192  ";color:var(--accent)}
+.stack{margin-top:14px;font-size:13px;color:var(--mute)}
+figure{margin-top:16px}
+img{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
+figcaption{font-size:12px;color:var(--mute);margin-top:6px}
+footer{padding-top:40px;padding-bottom:48px;font-size:14px;color:var(--mute)}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 0;margin-bottom:32px;gap:8px}
+nav a{text-decoration:none;padding:4px 12px;border-radius:99px;border:1px solid var(--line)}
+nav a[aria-current]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+header{padding-top:12px}
+.intro{display:flex;gap:28px;flex-wrap:wrap;align-items:center}
+.intro img{width:190px;border-radius:12px}
+.intro div{flex:1;min-width:260px}
+.btn{display:inline-block;margin-top:16px;background:var(--accent);color:var(--bg);text-decoration:none;border-radius:8px;padding:9px 18px}
+.bio{display:grid;grid-template-columns:max-content 1fr;gap:6px 20px}
+.bio dt{margin:0;font-size:15px}
+.js section{display:none}.js section.on{display:block}
+ul{padding-left:20px}ul.flow{padding-left:0}
+</style>
+</head>
+<body>
+<header><nav><a href="#home">Home</a><a href="#scoring">Scoring App</a><a href="#portal">Ethics Portal</a><a href="#bersepadu">Sistem Bersepadu</a><a href="#dashboard">Dashboards</a><a href="#fyp">Final Year Project</a></nav></header>
+<main>
+<section id="home"><div class="intro"><img src="img/photo.jpg" alt="Muhammad Zahin Nazran">
+<div><h1>Muhammad Zahin Nazran</h1>
+<p class="lead">I turn spreadsheet-based processes into working systems.</p>
+<a class="btn" href="Resume_Zahin_Nazran.pdf" download>Download resume (PDF)</a></div></div>
+<h2>Biodata</h2>
+<article><dl class="bio">
+<dt>Current role</dt><dd>Research Assistant, Pusat Jaminan Kualiti, UKM (Nov 2026 to present)</dd>
+<dt>Education</dt><dd>BSc (Hons) Statistics, Universiti Kebangsaan Malaysia (2022 to 2026)</dd>
+<dt>Certification</dt><dd>Microsoft Certified: Power BI Data Analyst Associate (PL-300)</dd>
+<dt>Location</dt><dd>Cheras, Selangor</dd>
+<dt>Languages</dt><dd>Malay (native), English (fluent)</dd>
+<dt>Email</dt><dd><a href="mailto:zahinnazran@gmail.com">zahinnazran@gmail.com</a></dd>
+<dt>LinkedIn</dt><dd><a href="https://linkedin.com/in/zahinnazran">linkedin.com/in/zahinnazran</a></dd>
+</dl></article>
+<h2>Experience</h2>
+<article><dl>
+<dt>Research Assistant, Kualiti UKM (Nov 2026 to present)</dt><dd>Power BI dashboards, programme master data and automated deadline reminders.</dd>
+<dt>Data and Systems Developer, freelance (Sep to Oct 2026)</dt><dd>Programme accreditation system, Power BI training modules and a research ethics portal.</dd>
+<dt>Data Analyst / BI Trainee, internship (Mar to Aug 2026)</dt><dd>Accreditation dashboard, ETL and automation, multi-faculty data entry portal and a Power BI workshop.</dd>
+</dl></article>
+<h2>Skills</h2><article>
+<dl>
+<dt>Analysis</dt><dd>Process analysis, workflow design, user acceptance testing, documentation and training</dd>
+<dt>Data</dt><dd>Power BI, Power Query, Excel, Python (Pandas, NumPy), R, SQL, DAX</dd>
+<dt>Building</dt><dd>Google Apps Script, JavaScript, HTML, CSS, Cloud Run, Supabase, Git, AI-assisted development (Claude)</dd>
+</dl>
+</article><article id="cert"><h3>Certification</h3><p>Microsoft Certified: Power BI Data Analyst Associate (December 2025, valid until December 2027)</p><p><a class="btn" href="img/cert-pl300.png" target="_blank" rel="noopener">Click here to see the certificate</a></p></article></section>
+<section id="scoring"><article><h3>Accreditation scoring web app</h3><span class="status">In use</span><p class="lead">One web app for two accreditation assessment instruments that used to be separate Excel files.</p><dl><dt>The problem</dt><dd>Panel members, faculties and the quality centre each work on the same assessment at different stages. Excel files do not show whose turn it is.</dd><dt>What I solved</dt><dd><ul><li>Both instruments in one place</li><li>Score and verdict calculated as the form is filled</li><li>Stages with send-back notes, so returned work has a recorded reason</li><li>Found a COPPA standard missing from the original Excel form</li></ul></dd><dt>What changes for staff</dt><dd><ul><li>Panel members see the result while scoring instead of after compiling</li><li>Each role gets an email when it is their turn</li><li>Administrators create and manage assessments from one screen</li><li>Reports are exported to Word or PDF from the same record</li></ul></dd></dl><figure><img src="img/scoring-form.png" alt="Programme information, demo data"><figcaption>Programme information, demo data</figcaption></figure><figure><img src="img/scoring-area.png" alt="Scoring one assessment area, demo data"><figcaption>Scoring one assessment area, demo data</figcaption></figure><figure><img src="img/scoring-admin.png" alt="Administrator screen"><figcaption>Administrator screen</figcaption></figure><p class="stack">Google Apps Script, Google Sheets, JavaScript</p></article></section>
+<section id="portal"><article><h3>Research ethics application portal</h3><span class="status">Deployed to production</span><p class="lead">An online portal that carries an ethics application from submission to approval letter.</p><dl><dt>The problem</dt><dd>One application passes through the applicant, supervisor, faculty, reviewers and secretariat, with documents and deadlines at each step.</dd><dt>What I solved</dt><dd><ul><li>A single 10-step workflow with six user roles</li><li>Login by one-time email code</li><li>Automatic reminders and an audit log</li><li>Applicant screens in Malay and English</li></ul></dd><dt>What changes for staff</dt><dd><ul><li>Applicants can check their status without asking the office</li><li>The secretariat can see which applications are late or near the deadline</li><li>Reminders go out without someone writing each email</li><li>Every action leaves a record</li></ul></dd></dl><figure><img src="img/portal-head.png" alt="Application title and status"><img src="img/portal-steps.png" alt="Progress tracker" style="margin-top:8px"><figcaption>Applicant status view, sample data</figcaption></figure><figure><img src="img/portal-list.png" alt="Secretariat list with deadline indicators, sample data"><figcaption>Secretariat list with deadline indicators, sample data</figcaption></figure><figure><img src="img/portal-form.png" alt="Application form"><figcaption>Application form</figcaption></figure><p class="stack">Google Apps Script, Google Sheets, JavaScript</p></article></section>
+<section id="bersepadu"><article><h3>Integrated accreditation tracking system</h3><span class="status">User acceptance testing</span><p class="lead">One web app that tracks every programme assessment from document submission to approval.</p><dl><dt>The problem</dt><dd>Progress was spread across many spreadsheets, so it was hard to see which programme was late or who had to act next.</dd><dt>What I solved</dt><dd><ul><li>One record per assessment, with each step and its deadline</li><li>Urgent list and traffic-light status for late and nearly due work</li><li>Review board showing what waits for internal checking and for how long</li><li>Analytics by assessment type, status and current step</li></ul></dd><dt>What changes for staff</dt><dd><ul><li>Staff see the most urgent cases first</li><li>Each programme shows its next action and who is responsible</li><li>Reviewers can see their waiting work in one place</li></ul></dd></dl><figure><img src="img/sb-dash.png" alt="Dashboard with the most urgent cases (demo data)"><figcaption>Dashboard with the most urgent cases (demo data)</figcaption></figure><figure><img src="img/sb-detail.png" alt="Where one programme is in the process (demo data)"><figcaption>Where one programme is in the process (demo data)</figcaption></figure><figure><img src="img/sb-kanban.png" alt="Internal review board (demo data)"><figcaption>Internal review board (demo data)</figcaption></figure><figure><img src="img/sb-analytics.png" alt="Analytics (demo data)"><figcaption>Analytics (demo data)</figcaption></figure><p class="stack">Google Apps Script, Google Sheets, JavaScript</p></article></section>
+<section id="dashboard"><article><h3>Accreditation dashboards</h3><span class="status">New system in user acceptance testing</span><p class="lead">Dashboards and automation that show where each programme stands.</p><dl><dt>The problem</dt><dd>Progress was spread across many spreadsheets, and certificates were prepared by hand over several hours.</dd><dt>What I solved</dt><dd><ul><li>Dashboard for 37 programmes with 70+ DAX measures</li><li>Pareto charts and traffic-light indicators</li><li>28 faculty spreadsheets combined into one validated dataset</li><li>Certificate generation automated, 78+ per batch</li></ul></dd><dt>What changes for staff</dt><dd><ul><li>Management can see which programmes are at risk and where they are stuck</li><li>Staff work from one dataset instead of merging files</li><li>Certificates no longer need the manual multi-hour process</li></ul></dd></dl><figure><img src="img/dash-map.png" alt="Where each programme is in the process (sample data)"><figcaption>Where each programme is in the process (sample data)</figcaption></figure><figure><img src="img/dash-bottleneck.png" alt="Bottlenecks, late cases and who holds the next action (sample data)"><figcaption>Bottlenecks, late cases and who holds the next action (sample data)</figcaption></figure><p class="stack">Power BI, DAX, Power Query, Python, Google Apps Script</p></article></section>
+<section id="fyp"><article><h3>Bitcoin and gold price volatility in MYR</h3><span class="status">Final year project</span><p class="lead">A comparison of a statistical model and a neural network on two very different assets.</p><dl><dt>The problem</dt><dd>Bitcoin and gold prices move differently, so one forecasting method may not suit both.</dd><dt>What I solved</dt><dd><ul><li>Prepared 3,287 daily observations from 2016 to 2024</li><li>Tested stationarity and applied log returns</li><li>Built ARIMA-GARCH and LSTM models for forecasting and volatility</li></ul></dd><dt>What changes for staff</dt><dd><ul><li>This is academic work, not a staff system. It shows how I handle time series data from raw prices to model comparison.</li></ul></dd></dl><p class="stack">ARIMA-GARCH, LSTM, time series analysis</p></article></section>
+</main>
+<footer>Diagrams and descriptions are simplified. Screenshots use sample data.</footer>
+<script>
+document.documentElement.classList.add('js');
+function show(){
+  var id = location.hash.slice(1);
+  if (!document.querySelector('section#' + CSS.escape(id || 'home'))) id = 'home';
+  id = id || 'home';
+  document.querySelectorAll('section').forEach(function(x){ x.classList.toggle('on', x.id === id) });
+  document.querySelectorAll('nav a').forEach(function(a){ a.getAttribute('href') === '#' + id ? a.setAttribute('aria-current','page') : a.removeAttribute('aria-current') });
+  scrollTo(0, 0);
+}
+addEventListener('hashchange', show); show();
+</script>
+</body>
+</html>
